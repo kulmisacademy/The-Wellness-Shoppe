@@ -1,0 +1,505 @@
+Product Requirements Document (PRD)
+The Wellness Shoppe – Professional Website Demo
+Version 1.0
+Purpose: Client Presentation Demo
+Prepared For: The Wellness Shoppe
+Project Overview
+Project Name
+
+The Wellness Shoppe – Premium Wellness & Nutrition Website Demo
+
+Project Goal
+
+Design a modern, premium, and highly engaging website demo that represents The Wellness Shoppe as Somalia's trusted destination for sports nutrition, supplements, and healthy living. The demo should impress stakeholders, strengthen brand credibility, and showcase how the company can establish a strong online presence before developing the complete eCommerce platform.
+
+The focus of this phase is presentation and branding, not full functionality.
+
+Project Vision
+
+Create a world-class digital experience that reflects professionalism, trust, health, fitness, and innovation.
+
+Visitors should immediately understand that The Wellness Shoppe is a premium wellness brand dedicated to helping customers achieve healthier and stronger lifestyles.
+
+Website Objectives
+Build customer trust
+Strengthen brand identity
+Present products professionally
+Showcase company values
+Increase WhatsApp inquiries
+Prepare the business for future online sales
+Deliver a premium first impression
+Design Style
+
+Modern
+
+Premium
+
+Luxury
+
+Minimal
+
+Clean
+
+Bright
+
+Elegant
+
+Healthy Lifestyle Inspired
+
+Fitness Inspired
+
+Professional
+
+Brand Personality
+
+Professional
+
+Trusted
+
+Energetic
+
+Healthy
+
+Modern
+
+Premium
+
+Friendly
+
+Reliable
+
+Color Palette
+
+Primary Blue
+
+White
+
+Light Gray
+
+Soft Sky Blue
+
+Fresh Green (Accent)
+
+Large white spaces
+
+Soft gradients
+
+Glassmorphism effects
+
+Rounded corners
+
+Premium shadows
+
+Typography
+
+Headings
+
+Poppins ExtraBold
+
+Body
+
+Inter
+
+Buttons
+
+Semi Bold
+
+Large typography
+
+Excellent spacing
+
+Website Structure
+1. Hero Section
+
+The hero section should create an immediate premium impression.
+
+Large lifestyle background
+
+Premium supplement products
+
+Modern gradients
+
+Smooth animations
+
+Professional headline
+
+Example Headline
+
+Your Journey to Better Health Starts Here
+
+Subtitle
+
+Premium supplements, sports nutrition, vitamins, and wellness products designed to help you become stronger, healthier, and more confident.
+
+Buttons
+
+Shop Products
+Contact on WhatsApp
+
+Right Side
+
+Professional product showcase
+
+Floating supplement bottles
+
+Animated background shapes
+
+Customer trust badge
+
+2. Trusted By Section
+
+Display trust indicators.
+
+Example
+
+Thousands of Happy Customers
+
+Premium Imported Products
+
+Authentic Supplements
+
+Professional Customer Service
+
+Fast Delivery
+
+3. Featured Categories
+
+Beautiful category cards.
+
+Protein
+
+Mass Gainer
+
+Creatine
+
+Pre Workout
+
+Fat Burner
+
+Vitamins
+
+Accessories
+
+Healthy Snacks
+
+Hover animations
+
+Gradient cards
+
+Icons
+
+4. About The Wellness Shoppe
+
+Professional company introduction.
+
+Explain
+
+Who they are
+
+What they sell
+
+Why customers trust them
+
+Mission
+
+Vision
+
+Core Values
+
+Professional image
+
+5. Featured Products
+
+Beautiful product cards
+
+Each includes
+
+Product Image
+
+Product Name
+
+Short Description
+
+Benefits
+
+Price Placeholder
+
+View Details Button
+
+Products can be demo only.
+
+6. Why Choose Us
+
+Professional feature cards.
+
+100% Authentic Products
+
+Premium International Brands
+
+Professional Customer Support
+
+Affordable Prices
+
+Expert Guidance
+
+Quality Guaranteed
+
+Fast Response
+
+Trusted by Customers
+
+7. Customer Success
+
+Transformation section.
+
+Healthy lifestyle
+
+Fitness motivation
+
+Customer achievements
+
+Professional testimonials
+
+Review cards
+
+5-Star ratings
+
+8. Brands We Offer
+
+Professional logo slider.
+
+Prime Nutrition
+
+Optimum Nutrition
+
+Applied Nutrition
+
+Kevin Levrone
+
+BioTech USA
+
+Dymatize
+
+More Coming Soon
+
+9. Healthy Lifestyle Section
+
+Large modern section.
+
+Motivational headline.
+
+Healthy living starts with good nutrition, consistency, and the right support.
+
+Lifestyle images
+
+Workout
+
+Nutrition
+
+Health
+
+Recovery
+
+10. Contact Section
+
+Professional contact cards.
+
+WhatsApp
+
+Phone
+
+Location
+
+Working Hours
+
+Google Map Placeholder
+
+Contact Form
+
+11. Footer
+
+Company
+
+Quick Links
+
+Categories
+
+Social Media
+
+WhatsApp
+
+Privacy Policy
+
+Copyright
+
+UI Components
+
+Glass Cards
+
+Rounded Buttons
+
+Soft Shadows
+
+Gradient Backgrounds
+
+Hover Animations
+
+Animated Counters
+
+Floating Icons
+
+Smooth Scrolling
+
+Parallax Effects
+
+Fade Animations
+
+Loading Animations
+
+Modern Cards
+
+Navigation
+
+Home
+
+About
+
+Products
+
+Brands
+
+Wellness
+
+Contact
+
+WhatsApp Button
+
+Sticky Navigation
+
+Transparent Navigation
+
+Scroll Animation
+
+Responsive Design
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+Large Screens
+
+Ultra Wide Screens
+
+Images
+
+Use premium lifestyle photography.
+
+Healthy people
+
+Fitness
+
+Supplements
+
+Gym
+
+Nutrition
+
+Modern Store
+
+Professional Team
+
+Imported Products
+
+Bright environments
+
+Animations
+
+Framer Motion
+
+Smooth fade
+
+Slide animations
+
+Floating products
+
+Button hover
+
+Card lift
+
+Number counters
+
+Image zoom
+
+Parallax scrolling
+
+Page transitions
+
+Technology Stack
+
+Next.js
+
+React
+
+TypeScript
+
+Tailwind CSS
+
+Framer Motion
+
+Shadcn UI
+
+Lucide Icons
+
+Responsive Layout
+
+SEO Ready
+
+Performance Optimized
+
+Performance Goals
+
+Google Lighthouse 95+
+
+Fast Loading
+
+Optimized Images
+
+Clean Code
+
+Responsive Design
+
+SEO Friendly
+
+Accessibility Ready
+
+Demo Scope
+
+This is a presentation website only.
+
+Included:
+
+Professional landing page
+Brand presentation
+Demo products
+Company introduction
+Contact information
+Premium UI/UX
+Responsive design
+Animations
+
+Not Included (Future Phase):
+
+Shopping cart
+Online payments
+Customer accounts
+Inventory management
+Order tracking
+Admin dashboard
+Product management system
+Final Goal
+
+The website should feel like the digital presence of a premium international wellness brand. Every section should communicate trust, quality, and professionalism, leaving potential clients with confidence that The Wellness Shoppe is the leading destination in Somalia for authentic supplements, sports nutrition, and wellness products. The demo should be visually striking, modern, and polished, making it easy for stakeholders to approve the full website development project.
